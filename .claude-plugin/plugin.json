@@ -1,0 +1,22 @@
+{
+  "name": "stxsim",
+  "displayName": "StxSim",
+  "version": "0.2.2",
+  "description": "Model how work flows through your business, see where people wait, and find the staffing that meets your goals.",
+  "author": {
+    "name": "StxSim LLC",
+    "url": "https://stxsim.com"
+  },
+  "homepage": "https://stxsim.com",
+  "privacyPolicyUrl": "https://stxsim.com/privacy",
+  "license": "Proprietary",
+  "keywords": [
+    "simulation",
+    "operations",
+    "staffing",
+    "queueing",
+    "workforce planning",
+    "process",
+    "what-if"
+  ]
+}

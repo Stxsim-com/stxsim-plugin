@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stxsim": {
+      "type": "http",
+      "url": "https://stxsim.com/mcp"
+    }
+  }
+}
